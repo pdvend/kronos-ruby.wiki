@@ -5,7 +5,7 @@ module Kronos
   module Storage
     class Template
       def reports
-        # Returns all previous Kronos::Report that where saved using #register_report 
+        # Returns all previous Kronos::Report that were saved using #register_report 
       end
 
       def scheduled_tasks
